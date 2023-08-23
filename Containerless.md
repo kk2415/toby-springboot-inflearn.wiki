@@ -8,5 +8,13 @@ Container란 무엇일까
 서버가 동적인 컨텐츠를 제공하기 위해서는 여러 컴포넌트가 실행되야하며 이 여러 웹 컴포넌트는 Web Container에 의해서 관리된다.
 Web Container는 웹 컴포넌트의 생명주기를 관리하고, 요청을 매핑해준다.
 
-자바의 대표적인 Web Container는 바로 Servlet Container이다.
+자바의 대표적인 Web Container는 바로 Servlet Container이다. 대표적인 서블릿 컨테이너로는 톰캣이 있다.
 ![image](https://github.com/kk2415/toby-springboot-inflearn/assets/79124915/34c97a0a-3e48-451a-9c7a-b1d1ef2b53fe)
+
+하지만 서블릿에 대한 많은 자바 개발자의 불만이 있었고, 결국 스프링 프레임워크가 개발된다. 그렇다고 서블릿이 사라지는 건 아니다
+스프링 컨테이너는 서블릿 컨테이너 뒤에 존재한다.
+![image](https://github.com/kk2415/toby-springboot-inflearn/assets/79124915/90fd5c83-11e3-40b9-ac30-182c138518c2)
+
+결국 스프링 컨테이너를 띄우려면 서블릿 컨테이너를 띄어야하지만 그 작업이 간단하지 않다. 진입장벽이 높다.
+
+
